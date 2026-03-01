@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaka Launcher</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #0a0c12;
+            color: #ffffff;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        .header {
+            background: #121620;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #2a3140;
+        }
+        .logo {
+            font-size: 32px;
+            font-weight: 800;
+        }
+        .logo span {
+            color: #ffaa33;
+        }
+        .nav a {
+            color: #e0e0e0;
+            text-decoration: none;
+            margin-left: 30px;
+        }
+        .hero {
+            background: linear-gradient(135deg, #0a0c12 0%, #1a1f2a 100%);
+            padding: 100px 20px;
+            text-align: center;
+            border-bottom: 1px solid #2a3140;
+        }
+        .hero h1 {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+        .hero h1 span {
+            color: #ffaa33;
+        }
+        .hero p {
+            font-size: 20px;
+            color: #a0b0c0;
+            margin-bottom: 40px;
+        }
+        .btn {
+            padding: 16px 40px;
+            font-size: 18px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-primary {
+            background: #ffaa33;
+            color: #0a0c12;
+        }
+        .btn-secondary {
+            background: #28303f;
+            color: #ffffff;
+        }
+        .section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 40px;
+        }
+        .section-title span {
+            color: #ffaa33;
+        }
+        .download-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin: 40px 0;
+        }
+        .download-card {
+            background: #121620;
+            padding: 40px 25px;
+            border-radius: 20px;
+            text-align: center;
+            border: 1px solid #2a3140;
+        }
+        .os-icon {
+            font-size: 56px;
+            margin-bottom: 20px;
+        }
+        .download-card h3 {
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+        .download-card p {
+            color: #a0b0c0;
+            margin-bottom: 20px;
+        }
+        .download-card .btn {
+            width: 100%;
+            padding: 14px;
+            background: #28303f;
+            color: white;
+        }
+        .download-card .btn:hover {
+            background: #ffaa33;
+            color: #0a0c12;
+        }
+        .game-block {
+            background: #121620;
+            border-radius: 20px;
+            padding: 40px;
+            border: 1px solid #2a3140;
+            margin: 40px 0;
+        }
+        .game-icon {
+            font-size: 64px;
+            margin-bottom: 20px;
+        }
+        .game-block h2 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+        .game-file {
+            background: #1e2636;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .game-name {
+            font-size: 18px;
+            color: #ffaa33;
+        }
+        .game-size {
+            color: #a0b0c0;
+        }
+        .game-file .btn {
+            padding: 10px 30px;
+            background: #ffaa33;
+            color: #0a0c12;
+        }
+        .how-it-works {
+            background: #121620;
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid #2a3140;
+            margin: 40px 0;
+        }
+        .how-it-works h3 {
+            color: #ffaa33;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+        .how-it-works ol {
+            padding-left: 20px;
+        }
+        .how-it-works li {
+            margin: 10px 0;
+            color: #d0e0f0;
+        }
+        .footer {
+            background: #0f151f;
+            padding: 30px;
+            text-align: center;
+            border-top: 1px solid #2a3140;
+            color: #607080;
+        }
+        @media (max-width: 900px) {
+            .download-cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">💩 <span>KAKA</span></div>
+        <div class="nav">
+            <a href="#">Главная</a>
+            <a href="#download">Скачать</a>
+        </div>
+    </div>
+
+    <div class="hero">
+        <h1>KAKA <span>LAUNCHER</span></h1>
+        <p>Простой лаунчер для игр. Без регистрации и лишних телодвижений.</p>
+        <div class="buttons">
+            <a href="#download" class="btn btn-primary">Скачать лаунчер</a>
+        </div>
+    </div>
+
+    <div class="section" id="download">
+        <h2 class="section-title">СКАЧАТЬ <span>ЛАУНЧЕР</span></h2>
+        
+        <div class="download-cards">
+            <div class="download-card">
+                <div class="os-icon">🪟</div>
+                <h3>Windows</h3>
+                <p>Версия 1.0.0</p>
+                <p>12 MB</p>
+                <a href="https://github.com/xizk1/Kaka/raw/main/assets/launcher/KakaLauncher.exe" class="btn" download>Скачать .exe</a>
+            </div>
+            <div class="download-card">
+                <div class="os-icon">🍎</div>
+                <h3>macOS</h3>
+                <p>Версия 1.0.0</p>
+                <p>15 MB</p>
+                <a href="#" class="btn" onclick="alert('Версия для macOS появится скоро'); return false;">Скоро</a>
+            </div>
+            <div class="download-card">
+                <div class="os-icon">🐧</div>
+                <h3>Linux</h3>
+                <p>Версия 1.0.0</p>
+                <p>14 MB</p>
+                <a href="#" class="btn" onclick="alert('Версия для Linux появится скоро'); return false;">Скоро</a>
+            </div>
+        </div>
+
+        <h2 class="section-title">ДОСТУПНАЯ <span>ИГРА</span></h2>
+        
+        <div class="game-block">
+            <div class="game-icon">🎮</div>
+            <h2>main.kaka</h2>
+            <p style="color: #a0b0c0; margin-bottom: 20px;">Основная игра для лаунчера</p>
+            
+            <div class="game-file">
+                <div>
+                    <span class="game-name">main.kaka</span>
+                    <span class="game-size"> (~ размер файла)</span>
+                </div>
+                <a href="https://github.com/xizk1/Kaka/raw/main/assets/games/main.kaka" class="btn" download>Скачать .kaka</a>
+            </div>
+            
+            <p class="note" style="color: #607080; margin-top: 20px;">* После скачивания откройте файл через лаунчер Kaka</p>
+        </div>
+
+        <div class="how-it-works">
+            <h3>КАК ЭТО РАБОТАЕТ</h3>
+            <ol>
+                <li>Скачиваете лаунчер Kaka под Windows</li>
+                <li>Запускаете лаунчер (установка не требуется)</li>
+                <li>Скачиваете файл main.kaka</li>
+                <li>Открываете main.kaka через лаунчер</li>
+                <li>Игра появляется в библиотеке — запускайте</li>
+            </ol>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>© 2025 Kaka Launcher. Только лаунчер, без лишних игр в названии.</p>
+    </div>
+</body>
+</html>
